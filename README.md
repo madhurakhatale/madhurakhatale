@@ -32,26 +32,40 @@ I'm a Computer Engineering student who enjoys building practical tools at the in
 
 ### 🚀 Featured Projects
 
-**🔐 [Password Strength Checker](https://github.com/madhurakhatale/password-strength-checker)**
-Rates passwords using entropy and pattern detection, with tips to improve them.
+**🔐 [Password Strength Checker](https://github.com/madhurakhatale/password-strength-checker)**  
+Rates passwords using entropy and pattern detection, with tips to improve them.  
 `Python` `Streamlit` · [Live demo](https://madhura-password-checker.streamlit.app/)
 
-**🎣 [Phishing URL Detector](https://github.com/madhurakhatale/phishing-url-detector)**
-Scores URLs for phishing risk using 12 structural checks, without visiting the link.
+![Last commit](https://img.shields.io/github/last-commit/madhurakhatale/password-strength-checker)
+
+**🎣 [Phishing URL Detector](https://github.com/madhurakhatale/phishing-url-detector)**  
+Scores URLs for phishing risk using 12 structural checks, without visiting the link.  
 `Python` `Streamlit` · [Live demo](https://madhura-phishing-detector.streamlit.app/)
 
-**🔎 [Port Scanner](https://github.com/madhurakhatale/port-scanner)**
-Multi-threaded TCP port scanner built with Python sockets.
+![Last commit](https://img.shields.io/github/last-commit/madhurakhatale/phishing-url-detector)
+
+**🔎 [Port Scanner](https://github.com/madhurakhatale/port-scanner)**  
+Multi-threaded TCP port scanner built with Python sockets.  
 `Python` `Networking`
 
-**🛡️ [SSH Log Analyzer](https://github.com/madhurakhatale/ssh-log-analyzer)**
-Detects SSH brute-force attacks in Linux auth logs and flags possible compromises.
+![Last commit](https://img.shields.io/github/last-commit/madhurakhatale/port-scanner)
+
+**🛡️ [SSH Log Analyzer](https://github.com/madhurakhatale/ssh-log-analyzer)**  
+Detects SSH brute-force attacks in Linux auth logs and flags possible compromises.  
 `Python` `Regex` `Log Analysis`
+
+![Last commit](https://img.shields.io/github/last-commit/madhurakhatale/ssh-log-analyzer)
 
 ### 📊 GitHub Stats
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=madhurakhatale&show_icons=true&hide_border=true" height="150">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=madhurakhatale&layout=compact&hide_border=true" height="150">
+  <img src="https://streak-stats.demolab.com/?user=madhurakhatale&hide_border=true" alt="GitHub streak" />
+</p>
+
+### 📊 GitHub at a Glance
+<p align="center">
+  <img src="https://img.shields.io/github/followers/madhurakhatale?label=Followers&style=for-the-badge" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/madhurakhatale?label=Stars&style=for-the-badge" alt="Stars" />
+  <img src="https://img.shields.io/badge/Projects-5-blue?style=for-the-badge" alt="Projects" />
 </p>
 
 ---
